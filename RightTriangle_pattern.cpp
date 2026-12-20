@@ -9,6 +9,6 @@ int main()
         {
             cout<<"*";
         }
-        cout<<"\n"<<endl;
+        cout<<endl;
     }
 }
