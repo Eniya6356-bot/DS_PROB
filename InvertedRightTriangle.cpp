@@ -2,23 +2,14 @@
 using namespace std;
 int main()
 {
-    int n,m;
+    int n;
     cout<<"Enter number of rows: ";
     cin>>n;
-    cout<<"Enter number of coluns:";
-    cin>>m;
     for(int i=1;i<=n;i++)
     {
-        for(int j=1;j<=m;j++)
+        for(int j=1;j<=n-i+1;j++)
         {
-            if(j<=n-i+1)
-            {
                 cout<<"*";
-            }
-            else
-            {
-                cout<<" ";
-            }
         }
         cout<<endl;
     }
